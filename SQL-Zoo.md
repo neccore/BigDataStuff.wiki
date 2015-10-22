@@ -140,7 +140,18 @@ AND
 population < (SELECT population FROM world WHERE name = 'Poland')
 `
 
-5 -
+5 - Show the name and the population of each country in Europe. Show the population as a percentage of the population of Germany.
+
+`
+SELECT name, concat(round( (population*100) / 
+                            (SELECT population 
+                              FROM world 
+                              WHERE name = 'Germany'
+                      ), 0)
+              ,'%') AS population
+FROM world 
+WHERE continent = 'Europe'
+`
 
 6 -
 
