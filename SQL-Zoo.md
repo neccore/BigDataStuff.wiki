@@ -191,7 +191,13 @@ ORDER BY continent`
 
 10 - Some countries have populations more than three times that of any of their neighbours (in the same continent). Give the countries and continents.
 
-`TODO`
+`SELECT name, continent 
+FROM world x
+WHERE population > ALL(SELECT population*3 
+                        FROM world y 
+                        WHERE y.continent = x.continent 
+                        AND y.name != x.name
+                      )`
 
 ## SUM and COUNT
 
