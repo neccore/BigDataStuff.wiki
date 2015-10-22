@@ -171,7 +171,14 @@ SELECT continent, name, area FROM world x
           AND area>0)
 `
 
-8 -
+8 - List each continent and the name of the country that comes first alphabetically.
+
+`
+SELECT continent, name
+FROM world x
+WHERE name < ALL(SELECT name FROM world y WHERE y.name = x.name AND name > 0)
+GROUP BY continent
+`
 
 9 -
 
