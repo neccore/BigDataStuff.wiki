@@ -1,5 +1,9 @@
 # SQL ZOO Solutions
 
+## SELECT basics
+
+## SELECT from WORLD Tutorial
+
 ## SELECT from Nobel Tutorial
 
 1 - Show all Nobel prizes for 1950. 
