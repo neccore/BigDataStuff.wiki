@@ -182,7 +182,11 @@ GROUP BY continent
 
 9 - Find the continents where all countries have a population <= 25000000. Then find the names of the countries associated with these continents. Show name, continent and population. 
 
+`TODO`
+
 10 - Some countries have populations more than three times that of any of their neighbours (in the same continent). Give the countries and continents.
+
+`TODO`
 
 ## SUM and COUNT
 
@@ -204,13 +208,28 @@ GROUP BY continent
 
 5 - What is the total population of ('France','Germany','Spain') 
 
-``
+`SELECT SUM(population) FROM world WHERE name IN ('France','Germany','Spain') `
 
-6 -
+6 - For each continent show the continent and number of countries. 
 
-7 -
+`SELECT continent, COUNT(name)
+FROM world
+GROUP BY continent`
 
-8 -
+7 - For each continent show the continent and number of countries with populations of at least 10 million. 
+
+`SELECT continent, COUNT(name) AS countries
+FROM world
+WHERE population >= 10000000
+GROUP BY continent
+`
+
+8 - List the continents that have a total population of at least 100 million. 
+
+`SELECT continent
+FROM world
+GROUP BY continent
+HAVING SUM(population) >= 100000000`
 
 ## The JOIN operation
 
