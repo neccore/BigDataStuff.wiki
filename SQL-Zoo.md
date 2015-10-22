@@ -176,13 +176,13 @@ SELECT continent, name, area FROM world x
 `
 SELECT continent, name
 FROM world x
-WHERE name < ALL(SELECT name FROM world y WHERE y.name = x.name AND name > 0)
+WHERE name = ALL(SELECT name FROM world y WHERE y.name = x.name AND name IS NOT NULL)
 GROUP BY continent
 `
 
-9 -
+9 - Find the continents where all countries have a population <= 25000000. Then find the names of the countries associated with these continents. Show name, continent and population. 
 
-10 -
+10 - Some countries have populations more than three times that of any of their neighbours (in the same continent). Give the countries and continents.
 
 ## SUM and COUNT
 
