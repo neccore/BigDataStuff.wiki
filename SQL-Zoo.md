@@ -30,6 +30,7 @@ FROM nobel
 WHERE subject = 'Peace' AND yr >= 2000`
 
 5 - Show all details (yr, subject, winner) of the Literature prize winners for 1980 to 1989 inclusive. 
+
 `
 SELECT *
 FROM nobel
