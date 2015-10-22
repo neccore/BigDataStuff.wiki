@@ -17,7 +17,7 @@
 7 - Show the countries that are big by area or big by population. Show name, population and area.
 
 `SELECT name, population, area
-FROM world
+FROM world \n
 WHERE population > 250000000 OR area > 3000000`
 
 8 - Show the countries that are big by area or big by population but not both. Show name, population and area.
