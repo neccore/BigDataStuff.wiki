@@ -97,3 +97,15 @@ SELECT winner, subject
  WHERE yr=1984
  ORDER BY subject IN ('Physics','Chemistry') ASC
 `
+
+## SELECT within SELECT Tutorial
+
+## SUM and COUNT
+
+## The JOIN operation
+
+## More JOIN operations
+
+## Using Null
+
+## Self join
