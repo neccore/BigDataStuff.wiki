@@ -2,6 +2,72 @@
 
 ## SELECT basics
 
+1 -
+
+2 -
+
+3 -
+
+4 -
+
+5 -
+
+6 -
+
+7 - Show the countries that are big by area or big by population. Show name, population and area.
+
+`SELECT name, population, area
+FROM world
+WHERE population > 250000000 OR area > 3000000`
+
+8 - Show the countries that are big by area or big by population but not both. Show name, population and area.
+
+`SELECT name, population, area
+FROM world
+WHERE population > 250000000 XOR area > 3000000`
+
+9 - For South America show population in millions and GDP in billions to 2 decimal places.
+
+`SELECT name, round(population/1000000,2), round(GDP/1000000000,2)
+FROM world
+WHERE continent = 'South America'`
+
+10 - Show per-capita GDP for the trillion dollar countries to the nearest $1000.
+
+`SELECT name, round(GDP/population,-3)
+FROM world
+WHERE GDP > 1000000000000`
+
+11 - Show the name and the continent - but substitute Australasia for Oceania - for countries beginning with N.
+
+`SELECT name, 
+       CASE WHEN continent='Oceania' THEN 'Australasia'
+            ELSE continent END
+  FROM world
+ WHERE name LIKE 'N%'`
+
+12 - Show the name and the continent - but substitute Eurasia for Europe and Asia; substitute America - for each country in North America or South America or Caribbean. Show countries beginning with A or B
+
+`SELECT name, 
+       CASE WHEN continent='Europe' THEN 'Eurasia'
+            WHEN continent='Asia' THEN 'Eurasia'
+            WHEN continent='North America' THEN 'America'
+            WHEN continent='South America' THEN 'America'
+            WHEN continent='Caribbean' THEN 'America'
+            ELSE continent END
+  FROM world`
+
+13 - Show the name, the original continent and the new continent of all countries.
+
+`SELECT name, continent,
+   CASE WHEN continent='Oceania' THEN 'Australasia'
+        WHEN continent =  'Eurasia' THEN 'Europe/Asia'
+        WHEN name='Turkey' THEN 'Europe/Asia'
+        WHEN continent='Caribbean' AND name LIKE 'B%' THEN 'North America'
+        WHEN continent='Caribbean' AND name NOT LIKE 'B%' THEN 'South America'
+        ELSE continent END
+FROM world ORDER BY name`
+
 ## SELECT from WORLD Tutorial
 
 ## SELECT from Nobel Tutorial
