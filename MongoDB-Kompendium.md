@@ -3,7 +3,6 @@
 ## Queries
 
 ## Backup and Restore
-**Backup**
 
 [Backup by Copying Underlying Data Files](https://docs.mongodb.org/manual/core/backups/#backup-with-file-copies)
 
@@ -16,4 +15,4 @@
 * https://docs.mongodb.org/manual/tutorial/backup-small-sharded-cluster-with-mongodump/
 * https://docs.mongodb.org/manual/tutorial/backup-sharded-cluster-with-database-dumps/
 
-
+[Restore](https://docs.mongodb.org/manual/reference/program/mongorestore/)
