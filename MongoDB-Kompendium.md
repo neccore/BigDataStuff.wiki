@@ -15,4 +15,4 @@
 * https://docs.mongodb.org/manual/tutorial/backup-small-sharded-cluster-with-mongodump/
 * https://docs.mongodb.org/manual/tutorial/backup-sharded-cluster-with-database-dumps/
 
-[Restore](https://docs.mongodb.org/manual/reference/program/mongorestore/)
+[Restore Manual](https://docs.mongodb.org/manual/reference/program/mongorestore/)
