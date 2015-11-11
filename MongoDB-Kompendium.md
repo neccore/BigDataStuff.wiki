@@ -13,7 +13,7 @@ gpgcheck=0
 enabled=1
 ```
 
-`sudo yum install -y mongodb-org-3.0.7 mongodb-org-server-3.0.7 mongodb-org-shell-3.0.7 mongodb-org-mongos-3.0.7 mongodb-org-tools-3.0.7`
+```sudo yum install -y mongodb-org-3.0.7 mongodb-org-server-3.0.7 mongodb-org-shell-3.0.7 mongodb-org-mongos-3.0.7 mongodb-org-tools-3.0.7```
 
 ## Import / Export
 
@@ -38,11 +38,11 @@ enabled=1
 
 Connect to Authentication secured MongoDB
 
-`mongo --port 27017 -u "myUserAdmin" -p "abc123" --authenticationDatabase "admin"`
+```mongo --port 27017 -u "myUserAdmin" -p "abc123" --authenticationDatabase "admin"```
 
 Create Users
 
-``
+```
 use admin
 db.createUser(
   {
@@ -51,11 +51,11 @@ db.createUser(
     roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
   }
 )
-``
+```
 
 Create Roles
 
-``
+```
 db.createRole(
    {
      role: "mongostatRole",
@@ -65,7 +65,7 @@ db.createRole(
      roles: []
    }
 )
-``
+```
 ## Indexes
 
 ## Replication / Sharding
