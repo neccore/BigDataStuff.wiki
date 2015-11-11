@@ -36,6 +36,36 @@ enabled=1
 
 ## Security
 
+Connect to Authentication secured MongoDB
+
+`mongo --port 27017 -u "myUserAdmin" -p "abc123" --authenticationDatabase "admin"`
+
+Create Users
+
+``
+use admin
+db.createUser(
+  {
+    user: "myUserAdmin",
+    pwd: "abc123",
+    roles: [ { role: "userAdminAnyDatabase", db: "admin" } ]
+  }
+)
+``
+
+Create Roles
+
+``
+db.createRole(
+   {
+     role: "mongostatRole",
+     privileges: [
+       { resource: { cluster: true }, actions: [ "serverStatus" ] }
+     ],
+     roles: []
+   }
+)
+``
 ## Indexes
 
 ## Replication / Sharding
