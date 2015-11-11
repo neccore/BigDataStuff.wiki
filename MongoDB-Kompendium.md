@@ -4,15 +4,16 @@
 
 ## Installation
 
-https://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/
-
-`[mongodb-org-3.0]
-name=MongoDB Repository
-baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/3.0/x86_64/
+Installation on a centos system, see: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/
+```
+[mongodb-org-2.6]
+name=MongoDB 2.6 Repository
+baseurl=http://downloads-distro.mongodb.org/repo/redhat/os/x86_64/
 gpgcheck=0
-enabled=1`
+enabled=1
+```
 
-_sudo yum install -y mongodb-org-3.0.7 mongodb-org-server-3.0.7 mongodb-org-shell-3.0.7 mongodb-org-mongos-3.0.7 mongodb-org-tools-3.0.7_
+`sudo yum install -y mongodb-org-3.0.7 mongodb-org-server-3.0.7 mongodb-org-shell-3.0.7 mongodb-org-mongos-3.0.7 mongodb-org-tools-3.0.7`
 
 ## Import / Export
 
