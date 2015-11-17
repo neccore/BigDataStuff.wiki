@@ -450,11 +450,17 @@ WHERE teamid = 'GER'
 2 - From the previous query you can see that Lars Bender's goal was scored in game 1012. Notice that the column matchid in the goal table corresponds to the id column in the game table. 
 
 ```
+SELECT id,stadium,team1,team2
+  FROM game 
+ WHERE id = 1012
 ```
 
 3 - Show the player, teamid and mdate and for every German goal. teamid='GER'
 
 ```
+SELECT player,teamid,mdate
+  FROM game JOIN goal ON (id=matchid)
+WHERE teamid='GER'
 ```
 
 
