@@ -439,6 +439,76 @@ HAVING SUM(population) >= 100000000
 
 ## The JOIN operation
 
+1 - Show matchid and player name for all goals scored by Germany. teamid = 'GER'
+
+```
+SELECT matchid, player 
+FROM goal 
+WHERE teamid = 'GER'
+```
+
+2 - 
+
+```
+```
+
+3 -
+
+```
+```
+
+
+4 -
+
+
+```
+```
+
+5 -
+
+```
+```
+
+6 -
+
+```
+```
+
+7 -
+
+```
+```
+
+8 -
+
+```
+```
+
+9 -
+
+```
+```
+
+10 -
+
+```
+```
+
+11 -
+
+```
+```
+
+12 -
+
+```
+```
+
+13 -
+
+```
+```
+
 ## More JOIN operations
 
 ## Using Null
