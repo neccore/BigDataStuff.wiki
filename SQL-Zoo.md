@@ -499,21 +499,34 @@ WHERE stadium = 'National Stadium, Warsaw'
 8 - Instead show the name of all players who scored a goal against Germany.
 
 ```
+SELECT DISTINCT player
+FROM game JOIN goal ON matchid = id 
+WHERE (team1='GER' OR  team2='GER') AND teamid != 'GER' 
 ```
 
 9 - Show teamname and the total number of goals scored.
 
 ```
+SELECT teamname, COUNT(teamid) AS goals
+  FROM eteam JOIN goal ON id=teamid
+GROUP BY teamname
 ```
 
 10 - Show the stadium and the number of goals scored in each stadium. 
 
 ```
+SELECT stadium, COUNT(matchid) AS goals
+FROM game JOIN goal ON (matchid = id)
+GROUP BY stadium
 ```
 
 11 - For every match involving 'POL', show the matchid, date and the number of goals scored.
 
 ```
+SELECT matchid,mdate,COUNT(matchid) AS goals
+FROM game JOIN goal ON (matchid = id)
+WHERE (team1 = 'POL' OR team2 = 'POL')
+GROUP BY matchid
 ```
 
 12 - For every match where 'GER' scored, show matchid, match date and the number of goals scored by 'GER'
