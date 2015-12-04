@@ -27,6 +27,7 @@ enabled=1
 [Backup with mongodump](https://docs.mongodb.org/manual/core/backups/)
 
 * https://docs.mongodb.org/manual/tutorial/backup-and-restore-tools/
+  mongodump does not locks the DB
 * https://docs.mongodb.org/manual/tutorial/backup-small-sharded-cluster-with-mongodump/
 * https://docs.mongodb.org/manual/tutorial/backup-sharded-cluster-with-database-dumps/
 
