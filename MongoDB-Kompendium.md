@@ -33,6 +33,8 @@ enabled=1
 
 [Restore Manual](https://docs.mongodb.org/manual/reference/program/mongorestore/)
 
+mongorestore $dump_dir
+
 ## Monitoring
 
 ## Security
